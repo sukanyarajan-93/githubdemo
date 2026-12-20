@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<suite name="loandept">
+<parameter name="lname" value="qacliclacademy" />
+<listeners>
+<listener class-name="testcases.Listener"/>
+</listeners>
+  <test name="listenertest">
+    <classes>
+      <class name="testcases.homeloan"/>
+      <class name="testcases.personalloan"/>
+    </classes>
+  </test> <!-- Test -->
+</suite> <!-- Suite -->

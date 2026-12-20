@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="1" passed="1" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2026-07-06T17:46:01 GST" name="Default suite" finished-at="2026-07-06T17:46:01 GST" duration-ms="52">
+    <groups>
+    </groups>
+    <test started-at="2026-07-06T17:46:01 GST" name="Default test" finished-at="2026-07-06T17:46:01 GST" duration-ms="52">
+      <class name="testcases.oopsconceptchild">
+        <test-method is-config="true" signature="def()[pri:0, instance:testcases.oopsconceptchild@77847718]" started-at="2026-07-06T17:46:01 GST" name="def" finished-at="2026-07-06T17:46:01 GST" duration-ms="8" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- def -->
+        <test-method signature="child()[pri:0, instance:testcases.oopsconceptchild@77847718]" started-at="2026-07-06T17:46:01 GST" name="child" finished-at="2026-07-06T17:46:01 GST" duration-ms="6" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- child -->
+        <test-method is-config="true" signature="ghi()[pri:0, instance:testcases.oopsconceptchild@77847718]" started-at="2026-07-06T17:46:01 GST" name="ghi" finished-at="2026-07-06T17:46:01 GST" duration-ms="1" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- ghi -->
+      </class> <!-- testcases.oopsconceptchild -->
+    </test> <!-- Default test -->
+  </suite> <!-- Default suite -->
+</testng-results>

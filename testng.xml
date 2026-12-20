@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<suite name="loandept">
+<parameter name="lname" value="qaclickacademy"/>
+  <test name="pl">
+  <groups>
+   <run>
+   <exclude name="fishy"/>
+   </run>
+   </groups>
+   <classes>
+   <class name="testcases.personalloan"/>
+   </classes>
+   
+  </test> <!-- Test -->
+</suite> <!-- Suite -->

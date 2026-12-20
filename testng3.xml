@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<suite name="loandept">
+  <test name="suspicious">
+   <groups>
+   <run>
+   <exclude name="fishy"/>
+   </run>
+   </groups>
+    <classes>
+      <class name="testcases.homeloan"/>
+       <class name="testcases.carloan"/>  
+      <class name="testcases.personalloan"/>
+    </classes>
+  </test>
+  
+</suite> <!-- Suite -->
