@@ -11,6 +11,10 @@ public class test1 {
 		System.out.println("hello friends");
 		System.out.println("hello everyone");
 		
+		System.out.println("hello everyone");
+		System.out.println("hello everyone");
+		
+		
 		
 		
 	}
