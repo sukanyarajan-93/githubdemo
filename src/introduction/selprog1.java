@@ -23,8 +23,10 @@ public class selprog1 {
 		System.setProperty("webdriver.edge.driver","C:\\Users\\fries\\OneDrive\\Documents\\msedgedriver.exe");
 		   WebDriver driver = new EdgeDriver();
 			driver.get("https://www.gemsoo-alquoz.com/");
+			
 			System.out.println(driver.getTitle());
 			System.out.println(driver.getCurrentUrl());
+			
 		
 			
 			//driver.quit();
